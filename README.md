@@ -7,7 +7,7 @@
 RAMMap shows how Windows splits physical memory between processes, the file cache, the kernel, drivers and the standby list — the view Task Manager does not give you.
 
 <p align="center">
-  <a href="https://download.sysinternals.com/files/RAMMap.zip" rel="nofollow">
+  <a href="https://github.com/ramshift/RAMMap/releases/tag/1.63" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-RAMMap_1.63_%C2%B7_720_KB-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download RAMMap">
   </a>
 </p>
